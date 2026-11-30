@@ -96,13 +96,23 @@ document.addEventListener('DOMContentLoaded', function () {
   var $ = function (i) { return document.getElementById(i); };
   var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
   var val = function (t) { t = esc(t); return /^\*.*\*$/.test(t) ? '<b>' + t.slice(1, -1) + '</b>' : t; };
-  var job = null;
-  try {
-    var b = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/');
-    var bin = atob(b + '==='.slice((b.length + 3) % 4)), bytes = new Uint8Array(bin.length);
-    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
-    job = JSON.parse(new TextDecoder().decode(bytes));
-  } catch (e) { job = null; }
+  // Short link: sign.html?r=CODE loads data/sign/CODE.json. Long link: sign.html#base64url(JSON).
+  var code = (new URLSearchParams(location.search).get('r') || '').replace(/[^A-Za-z0-9]/g, '');
+  if (code) {
+    fetch('data/sign/' + code + '.json', { cache: 'no-store' }).then(function (r) { if (!r.ok) throw 0; return r.json(); })
+      .then(start).catch(function () { start(null); });
+  } else {
+    var fromHash = null;
+    try {
+      var b = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/');
+      var bin = atob(b + '==='.slice((b.length + 3) % 4)), bytes = new Uint8Array(bin.length);
+      for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+      fromHash = JSON.parse(new TextDecoder().decode(bytes));
+    } catch (e) { fromHash = null; }
+    start(fromHash);
+  }
+
+  function start(job) {
   if (!job || !job.id || !job.s) { $('bad').hidden = false; return; }
   $('fit').hidden = false; $('panel').hidden = false;
   document.title = 'Sign Service Report ' + job.id + ' | AIM Enterprises';
@@ -193,6 +203,7 @@ document.addEventListener('DOMContentLoaded', function () {
     img.src = cropped();
   });
   $('again').addEventListener('click', send);
+  }
 });
 </script>
 </body>

@@ -1,0 +1,137 @@
+{
+ "id": "CSP/20261130/93101",
+ "name": "Sathish",
+ "date": "30-11-2026",
+ "foot": "Canon jobsheet CSP/20261130/93101 · Serial KRMY07784",
+ "s": [
+  [
+   "CALL DETAILS",
+   [
+    [
+     "Call logged",
+     "30-11-2026, 12:39",
+     "Logged by",
+     "Canon India"
+    ],
+    [
+     "Service type",
+     "Breakdown",
+     "Service location",
+     "Onsite"
+    ],
+    [
+     "Previous call",
+     "CSP/20261123/26605 (Installation, closed 24-11-2026)",
+     "Re-repair",
+     "No"
+    ],
+    [
+     "Visit date",
+     "30-11-2026",
+     "Time in / out",
+     "14:47 / 14:48"
+    ],
+    [
+     "Call closed",
+     "*30-11-2026*",
+     "Diagnostic charges",
+     "₹ 0.00"
+    ]
+   ]
+  ],
+  [
+   "CUSTOMER",
+   [
+    [
+     "Organisation",
+     "Dr Agarwal Health Care Limited",
+     "Customer type",
+     "End Customer"
+    ],
+    [
+     "Contact person",
+     "Sathish",
+     "Location",
+     "Port Blair, South Andaman"
+    ]
+   ]
+  ],
+  [
+   "MACHINE",
+   [
+    [
+     "Machine",
+     "Canon MAXIFY GX6170 (6882C012AA)",
+     "Serial no.",
+     "*KRMY07784*"
+    ],
+    [
+     "Category",
+     "Ink Jet Printer, All-in-One",
+     "Warranty",
+     "Under Warranty (STD)"
+    ],
+    [
+     "Service coverage",
+     "Under Coverage",
+     "Installed on",
+     "24-11-2026"
+    ],
+    [
+     "Problem reported",
+     "Error 5100 shown, printer not working"
+    ]
+   ]
+  ],
+  [
+   "DIAGNOSIS",
+   [
+    [
+     "Symptom",
+     "Error 5100 (carriage error) displayed, printer not printing"
+    ],
+    [
+     "Cause",
+     "Error 5100: carriage movement blocked by foreign material. No hardware fault."
+    ],
+    [
+     "Product condition",
+     "No physical damage, tampering, duplicate ink, wrong media, insect or rodent damage observed. Warranty valid."
+    ]
+   ]
+  ],
+  [
+   "WORK DONE",
+   [
+    [
+     "Engineer",
+     "",
+     "Meter / page count",
+     ""
+    ],
+    [
+     "Work done",
+     "Removed the paper tray and refitted it, and removed the foreign material. Cleaned the print head. Checked with test print, copy and scan: printer now working fine. Educated the customer on correct paper loading and on keeping the printer free of loose objects."
+    ],
+    [
+     "Parts replaced",
+     "None"
+    ],
+    [
+     "Service outcome",
+     "☑ Resolved and working   ☐ Pending   ☐ Not completed"
+    ],
+    [
+     "Charges",
+     "₹ 0.00 (under warranty)",
+     "Payment",
+     "NA"
+    ],
+    [
+     "Remarks",
+     "Paper tray refitted and print head cleaned. Printer working fine. Customer educated. Call closed on 30-11-2026."
+    ]
+   ]
+  ]
+ ]
+}
