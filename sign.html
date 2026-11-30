@@ -174,12 +174,12 @@ document.addEventListener('DOMContentLoaded', function () {
     var img = $('sigimg'); img.hidden = false;
     img.onload = function () {
       var t = sheet.style.transform; sheet.style.transform = 'none';
-      html2canvas(sheet, { scale: 2, backgroundColor: '#ffffff', useCORS: true }).then(function (c) {
+      html2canvas(sheet, { scale: 1.6, backgroundColor: '#ffffff', useCORS: true }).then(function (c) {
         sheet.style.transform = t; scale();
         var pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
         var w = 210, h = c.height * 210 / c.width;
         if (h > 297) { w = 297 * c.width / c.height; h = 297; }
-        pdf.addImage(c.toDataURL('image/jpeg', 0.92), 'JPEG', (210 - w) / 2, 0, w, h);
+        pdf.addImage(c.toDataURL('image/jpeg', 0.72), 'JPEG', (210 - w) / 2, 0, w, h);
         file = new File([pdf.output('blob')], 'AIM-Service-Report-' + job.id.replace(/[^\w-]+/g, '-') + '-signed.pdf', { type: 'application/pdf' });
         waText = 'Signed service report ' + job.id + ' from ' + name + '.';
         $('form').hidden = true; $('done').hidden = false;
