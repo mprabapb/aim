@@ -50,6 +50,14 @@ td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
 .btn.ghost { width: auto; margin: 0; padding: 6px 14px; font-size: 14px; font-weight: 400; color: #1a1a1a; background: #fff; border: 1px solid #9a9ca1; }
 .btn.wa { background: #1f8f4e; }
 .btn:disabled { opacity: .6; }
+body { padding-bottom: 96px; }
+.sendbar { position: fixed; left: 0; right: 0; bottom: 0; background: #fff; box-shadow: 0 -2px 10px rgba(0,0,0,.15); padding: 8px 12px 12px; }
+.sendbar .btn { max-width: 520px; margin: 4px auto 0; }
+.sendbar .msg { text-align: center; margin: 0; font-size: 14px; }
+.sendbar .ok { text-align: center; margin: 0; font-size: 14px; background: none; border: 0; padding: 0; }
+.sig .clr { position: absolute; top: 8px; right: 10px; z-index: 2; font: 600 11px Inter, Arial, sans-serif; padding: 3px 10px; border: 1px solid #9a9ca1; border-radius: 4px; background: #fff; cursor: pointer; }
+.sig .nm { font: 700 10px Inter, Arial, sans-serif; width: 150px; border: 0; border-bottom: 1px solid #e41920; padding: 0 2px; background: rgba(228,25,32,.04); }
+#sheet.capturing .sig .clr { display: none; }
 .msg { margin: 10px 0 0; font-size: 15px; color: #e41920; }
 .ok { background: #eef8f1; border: 1px solid #b9dfc6; border-radius: 8px; padding: 12px; margin-top: 4px; font-size: 15px; }
 [hidden] { display: none !important; }
@@ -66,25 +74,20 @@ td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
   <div id="secs"></div>
   <div class="conf">I confirm the above work was carried out to my satisfaction.</div>
   <div class="sig">
-    <div class="cust"><canvas id="pad" aria-label="Sign here"></canvas><div class="hint">Customer: sign here</div><span>Customer signature</span><small>Name: <b id="sname">______________________</b> &nbsp; Date: <b id="sdate">___________</b></small></div>
+    <div class="cust"><canvas id="pad" aria-label="Sign here"></canvas><div class="hint">Customer: sign here</div><span>Customer signature</span><button type="button" class="clr" id="clear">Clear</button><small>Name: <input id="name" class="nm" autocomplete="name" aria-label="Your name"><b id="sname" hidden></b> &nbsp; Date: <b id="sdate">___________</b></small></div>
     <div><span>Engineer signature<b id="eng"></b></span><small>Date: <b id="edate">___________</b></small></div>
   </div>
   <div class="foot"><span>AIM Enterprises, Canon Authorised Partner</span><span id="ft"></span></div>
 </div></div>
 
-<div class="panel" id="panel" hidden>
+<div class="sendbar" id="panel" hidden>
   <form id="form">
-    <h2>Sign this service report</h2>
-    <p>Please check the report above, then sign with your finger inside the red <b>Customer signature</b> box on the report.</p>
-    <div class="bar"><span>Made a mistake?</span><button type="button" class="btn ghost" id="clear">Clear signature</button></div>
-    <label for="name">Your name</label>
-    <input id="name" autocomplete="name" required>
-    <button class="btn" type="submit" id="go">Sign and Send to AIM</button>
     <p class="msg" id="msg" hidden></p>
+    <button class="btn" type="submit" id="go">Send Signed Report</button>
   </form>
   <div id="done" hidden>
-    <div class="ok"><b>Thank you. The signed report is ready.</b><br>If WhatsApp did not open, tap the button below and send the PDF to AIM Enterprises.</div>
-    <button class="btn wa" type="button" id="again">Send Signed Report on WhatsApp</button>
+    <p class="ok">Thank you. If WhatsApp did not open, tap below.</p>
+    <button class="btn wa" type="button" id="again">Send on WhatsApp</button>
   </div>
 </div>
 
@@ -164,10 +167,10 @@ document.addEventListener('DOMContentLoaded', function () {
     e.preventDefault();
     var name = $('name').value.trim();
     if (!inked) { msg('Please sign inside the red Customer signature box on the report.'); return; }
-    if (!name) { msg('Please enter your name.'); return; }
+    if (!name) { msg('Please type your name next to Name: in the signature box.'); $('name').focus(); return; }
     msg(''); $('go').disabled = true; $('go').textContent = 'Preparing signed report...';
     var now = new Date(), dd = ('0' + now.getDate()).slice(-2) + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + now.getFullYear();
-    $('sname').textContent = name; $('sdate').textContent = dd; $('edate').textContent = job.date || dd;
+    $('sname').textContent = name; $('sname').hidden = false; $('name').hidden = true; $('sdate').textContent = dd; $('edate').textContent = job.date || dd;
     setTimeout(function () {
       var t = sheet.style.transform; sheet.style.transform = 'none'; sheet.classList.add('capturing');
       html2canvas(sheet, { scale: 1.6, backgroundColor: '#ffffff', useCORS: true }).then(function (c) {
@@ -183,7 +186,8 @@ document.addEventListener('DOMContentLoaded', function () {
         send();
       }).catch(function () {
         sheet.style.transform = t; sheet.classList.remove('capturing'); scale();
-        $('go').disabled = false; $('go').textContent = 'Sign and Send to AIM'; msg('Could not prepare the report. Please try again.');
+        $('sname').hidden = true; $('name').hidden = false;
+        $('go').disabled = false; $('go').textContent = 'Send Signed Report'; msg('Could not prepare the report. Please try again.');
       });
     }, 50);
   });
