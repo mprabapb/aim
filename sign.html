@@ -30,10 +30,14 @@ td { border: 1px solid #d6d6d6; padding: 4px 8px; vertical-align: top; line-heig
 td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
 .conf { margin: 8px 0 12px; font-size: 12px; }
 .sig { display: flex; gap: 26px; }
-.sig > div { flex: 1; border: 1px solid #d6d6d6; height: 104px; padding: 6px 8px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 11.4px; position: relative; }
+.sig > div.cust { flex: 1.5; }
+.sig > div { flex: 1; border: 1px solid #d6d6d6; height: 150px; padding: 6px 8px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 11.4px; position: relative; }
 .sig > div span { border-top: 1px solid #333; padding-top: 3px; }
 .sig small { color: #555; font-size: 10px; }
-.sig img { position: absolute; left: 10px; bottom: 44px; max-height: 54px; max-width: 80%; }
+.sig canvas { position: absolute; left: 4px; right: 4px; top: 4px; bottom: 44px; width: calc(100% - 8px); height: calc(100% - 48px); touch-action: none; border: 2px dashed #e41920; border-radius: 4px; background: rgba(228,25,32,.04); cursor: crosshair; }
+.sig .hint { position: absolute; left: 0; right: 0; top: 38px; text-align: center; color: #e41920; font-size: 15px; font-weight: 700; pointer-events: none; }
+#sheet.capturing .sig canvas { border-color: transparent; background: transparent; }
+#sheet.capturing .sig .hint, #sheet.signed .sig .hint { display: none; }
 .foot { display: flex; justify-content: space-between; font-size: 9.8px; color: #777; border-top: 1px solid #ddd; margin-top: 14px; padding-top: 5px; }
 /* ---- Customer controls ---- */
 .panel { max-width: 640px; margin: 14px auto 30px; background: #fff; padding: 16px; border-radius: 10px; }
@@ -41,7 +45,6 @@ td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
 .panel p { margin: 0 0 10px; color: #555; font-size: 14px; }
 .panel label { display: block; font-size: 14px; color: #555; margin: 12px 0 6px; }
 .panel input { width: 100%; font: inherit; font-size: 16px; padding: 11px 12px; border: 1px solid #9a9ca1; border-radius: 8px; }
-#pad { display: block; width: 100%; height: 200px; border: 1px dashed #9a9ca1; border-radius: 8px; touch-action: none; background: #fff; }
 .bar { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 13px; color: #6b6b6b; }
 .btn { display: block; width: 100%; margin-top: 14px; padding: 14px; font: 700 17px Inter, Arial, sans-serif; color: #fff; background: #e41920; border: 0; border-radius: 8px; cursor: pointer; }
 .btn.ghost { width: auto; margin: 0; padding: 6px 14px; font-size: 14px; font-weight: 400; color: #1a1a1a; background: #fff; border: 1px solid #9a9ca1; }
@@ -63,7 +66,7 @@ td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
   <div id="secs"></div>
   <div class="conf">I confirm the above work was carried out to my satisfaction.</div>
   <div class="sig">
-    <div><img id="sigimg" alt="" hidden><span>Customer signature</span><small>Name: <b id="sname">______________________</b> &nbsp; Date: <b id="sdate">___________</b></small></div>
+    <div class="cust"><canvas id="pad" aria-label="Sign here"></canvas><div class="hint">Customer: sign here</div><span>Customer signature</span><small>Name: <b id="sname">______________________</b> &nbsp; Date: <b id="sdate">___________</b></small></div>
     <div><span>Engineer signature<b id="eng"></b></span><small>Date: <b id="edate">___________</b></small></div>
   </div>
   <div class="foot"><span>AIM Enterprises, Canon Authorised Partner</span><span id="ft"></span></div>
@@ -72,9 +75,8 @@ td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
 <div class="panel" id="panel" hidden>
   <form id="form">
     <h2>Sign this service report</h2>
-    <p>Please check the report above, then sign below with your finger.</p>
-    <canvas id="pad" aria-label="Signature pad"></canvas>
-    <div class="bar"><span>Sign inside the box</span><button type="button" class="btn ghost" id="clear">Clear</button></div>
+    <p>Please check the report above, then sign with your finger inside the red <b>Customer signature</b> box on the report.</p>
+    <div class="bar"><span>Made a mistake?</span><button type="button" class="btn ghost" id="clear">Clear signature</button></div>
     <label for="name">Your name</label>
     <input id="name" autocomplete="name" required>
     <button class="btn" type="submit" id="go">Sign and Send to AIM</button>
@@ -137,30 +139,15 @@ document.addEventListener('DOMContentLoaded', function () {
   }
   scale(); window.addEventListener('resize', scale);
 
-  // Signature pad
-  var cv = $('pad'), ctx = cv.getContext('2d', { willReadFrequently: true }), drawing = false, inked = false, last = null;
-  function size() {
-    var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1, keep = inked ? cv.toDataURL() : null;
-    cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineWidth = 2.6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
-    if (keep) { var im = new Image(); im.onload = function () { ctx.drawImage(im, 0, 0, r.width, r.height); }; im.src = keep; }
-  }
-  function pos(e) { var r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
-  cv.addEventListener('pointerdown', function (e) { e.preventDefault(); cv.setPointerCapture(e.pointerId); drawing = true; last = pos(e); ctx.beginPath(); ctx.arc(last.x, last.y, 1.2, 0, 7); ctx.fillStyle = '#111'; ctx.fill(); inked = true; });
+  // Signature pad inside the Customer signature box (the sheet is scaled, so map screen to canvas pixels)
+  var cv = $('pad'), ctx = cv.getContext('2d'), drawing = false, inked = false, last = null, K = 3;
+  cv.width = cv.offsetWidth * K; cv.height = cv.offsetHeight * K;
+  ctx.lineWidth = 2.2 * K; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111'; ctx.fillStyle = '#111';
+  function pos(e) { var r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) * cv.width / r.width, y: (e.clientY - r.top) * cv.height / r.height }; }
+  cv.addEventListener('pointerdown', function (e) { e.preventDefault(); cv.setPointerCapture(e.pointerId); drawing = true; last = pos(e); ctx.beginPath(); ctx.arc(last.x, last.y, 1.1 * K, 0, 7); ctx.fill(); inked = true; sheet.classList.add('signed'); });
   cv.addEventListener('pointermove', function (e) { if (!drawing) return; var p = pos(e); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p; });
-  ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (t) { cv.addEventListener(t, function () { drawing = false; }); });
-  window.addEventListener('resize', size); size();
-  $('clear').addEventListener('click', function () { ctx.clearRect(0, 0, cv.width, cv.height); inked = false; });
-
-  // Crop the signature to its ink so it sits neatly in the signature box
-  function cropped() {
-    var w = cv.width, h = cv.height, d = ctx.getImageData(0, 0, w, h).data, x0 = w, y0 = h, x1 = 0, y1 = 0;
-    for (var y = 0; y < h; y += 2) for (var x = 0; x < w; x += 2) if (d[(y * w + x) * 4 + 3] > 20) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
-    var m = 8; x0 = Math.max(0, x0 - m); y0 = Math.max(0, y0 - m); x1 = Math.min(w, x1 + m); y1 = Math.min(h, y1 + m);
-    var o = document.createElement('canvas'); o.width = x1 - x0; o.height = y1 - y0;
-    o.getContext('2d').drawImage(cv, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
-    return o.toDataURL('image/png');
-  }
+  ['pointerup', 'pointercancel'].forEach(function (t) { cv.addEventListener(t, function () { drawing = false; }); });
+  $('clear').addEventListener('click', function () { ctx.clearRect(0, 0, cv.width, cv.height); inked = false; sheet.classList.remove('signed'); });
 
   var file = null, waText = '';
   function msg(t) { $('msg').textContent = t; $('msg').hidden = !t; }
@@ -176,16 +163,15 @@ document.addEventListener('DOMContentLoaded', function () {
   $('form').addEventListener('submit', function (e) {
     e.preventDefault();
     var name = $('name').value.trim();
-    if (!inked) { msg('Please sign in the box before sending.'); return; }
+    if (!inked) { msg('Please sign inside the red Customer signature box on the report.'); return; }
     if (!name) { msg('Please enter your name.'); return; }
     msg(''); $('go').disabled = true; $('go').textContent = 'Preparing signed report...';
     var now = new Date(), dd = ('0' + now.getDate()).slice(-2) + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + now.getFullYear();
     $('sname').textContent = name; $('sdate').textContent = dd; $('edate').textContent = job.date || dd;
-    var img = $('sigimg'); img.hidden = false;
-    img.onload = function () {
-      var t = sheet.style.transform; sheet.style.transform = 'none';
+    setTimeout(function () {
+      var t = sheet.style.transform; sheet.style.transform = 'none'; sheet.classList.add('capturing');
       html2canvas(sheet, { scale: 1.6, backgroundColor: '#ffffff', useCORS: true }).then(function (c) {
-        sheet.style.transform = t; scale();
+        sheet.style.transform = t; sheet.classList.remove('capturing'); scale();
         var pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
         var w = 210, h = c.height * 210 / c.width;
         if (h > 297) { w = 297 * c.width / c.height; h = 297; }
@@ -196,11 +182,10 @@ document.addEventListener('DOMContentLoaded', function () {
         window.scrollTo(0, 0);
         send();
       }).catch(function () {
-        sheet.style.transform = t; scale();
+        sheet.style.transform = t; sheet.classList.remove('capturing'); scale();
         $('go').disabled = false; $('go').textContent = 'Sign and Send to AIM'; msg('Could not prepare the report. Please try again.');
       });
-    };
-    img.src = cropped();
+    }, 50);
   });
   $('again').addEventListener('click', send);
   }
