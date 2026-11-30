@@ -6,157 +6,160 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Sign Service Report | AIM Enterprises</title>
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap">
 <style>
-:root { --red: #e41920; --ink: #1a1a1a; --grey: #6b6b6b; --line: #dcdcdc; --soft: #f4f4f4; }
 * { box-sizing: border-box; }
-body { margin: 0; font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #fff; font-size: 16px; line-height: 1.45; }
-.wrap { max-width: 640px; margin: 0 auto; padding: 16px; }
-header { border-bottom: 3px solid var(--red); }
-header .wrap { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-.brand b { color: var(--red); font-size: 20px; letter-spacing: .02em; display: block; }
-.brand span { font-size: 12px; color: var(--grey); }
-header img { height: 18px; }
-h1 { font-size: 22px; margin: 18px 0 2px; }
-.job { color: var(--red); font-weight: 700; margin: 0 0 14px; word-break: break-all; }
-dl { margin: 0 0 18px; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
-dl div { display: grid; grid-template-columns: 38% 62%; border-top: 1px solid var(--line); }
-dl div:first-child { border-top: 0; }
-dt { background: var(--soft); color: var(--grey); font-size: 13px; padding: 8px 10px; }
-dd { margin: 0; padding: 8px 10px; font-size: 15px; word-wrap: break-word; }
-label { display: block; font-size: 14px; color: var(--grey); margin: 14px 0 6px; }
-input { width: 100%; font: inherit; padding: 11px 12px; border: 1px solid #9a9ca1; border-radius: 8px; }
-canvas { display: block; width: 100%; height: 210px; border: 1px dashed #9a9ca1; border-radius: 8px; touch-action: none; background: #fff; }
-.bar { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 13px; color: var(--grey); }
-.confirm { font-size: 15px; margin: 16px 0; }
-.btn { display: block; width: 100%; padding: 14px; font: 700 17px Arial, sans-serif; color: #fff; background: var(--red); border: 0; border-radius: 8px; cursor: pointer; }
-.btn.ghost { background: #fff; color: var(--ink); border: 1px solid #9a9ca1; width: auto; padding: 6px 14px; font-size: 14px; font-weight: 400; }
-.btn.wa { background: #1f8f4e; margin-top: 10px; }
-.msg { margin: 12px 0 0; font-size: 15px; }
-.msg.err { color: var(--red); }
-.done { background: #eef8f1; border: 1px solid #b9dfc6; border-radius: 8px; padding: 14px; margin-top: 16px; }
-.done img { max-width: 100%; border: 1px solid var(--line); margin-top: 10px; }
-footer { color: var(--grey); font-size: 12px; border-top: 1px solid var(--line); margin-top: 26px; }
+body { margin: 0; background: #e9e9e9; font-family: Inter, Arial, sans-serif; color: #1a1a1a; }
+/* ---- A4 report sheet (same design as the AIM Service Report PDF) ---- */
+#fit { margin: 12px auto 0; overflow: hidden; }
+#sheet { width: 794px; min-height: 1123px; background: #fff; padding: 38px 49px 30px; font-size: 12px; transform-origin: 0 0; box-shadow: 0 1px 6px rgba(0,0,0,.15); }
+.hdr { display: flex; justify-content: space-between; align-items: flex-start; border-bottom: 2px solid #e41920; padding-bottom: 8px; }
+.hdr .l img { height: 44px; display: block; }
+.hdr .l .p { font-weight: 700; font-size: 11px; margin-top: 4px; }
+.hdr .l .a { font-size: 10.4px; color: #555; max-width: 520px; line-height: 1.45; }
+.hdr .r { text-align: right; font-size: 10.4px; color: #555; line-height: 1.45; }
+.hdr .r img { height: 26px; display: block; margin: 0 0 3px auto; }
+.title { display: flex; justify-content: space-between; align-items: baseline; margin: 12px 0 8px; }
+.title h1 { font-size: 24px; margin: 0; }
+.title .jn { font-size: 14.5px; } .title .jn b { color: #e41920; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 8px; table-layout: fixed; }
+th.sec { background: #2b2b2b; color: #fff; text-align: left; font-size: 11.4px; letter-spacing: .06em; padding: 5px 8px; }
+td { border: 1px solid #d6d6d6; padding: 4px 8px; vertical-align: top; line-height: 1.35; font-size: 12px; }
+td.k { background: #f3f3f3; color: #555; font-size: 11px; width: 19%; }
+.conf { margin: 8px 0 12px; font-size: 12px; }
+.sig { display: flex; gap: 26px; }
+.sig > div { flex: 1; border: 1px solid #d6d6d6; height: 104px; padding: 6px 8px; display: flex; flex-direction: column; justify-content: flex-end; font-size: 11.4px; position: relative; }
+.sig > div span { border-top: 1px solid #333; padding-top: 3px; }
+.sig small { color: #555; font-size: 10px; }
+.sig img { position: absolute; left: 10px; bottom: 44px; max-height: 54px; max-width: 80%; }
+.foot { display: flex; justify-content: space-between; font-size: 9.8px; color: #777; border-top: 1px solid #ddd; margin-top: 14px; padding-top: 5px; }
+/* ---- Customer controls ---- */
+.panel { max-width: 640px; margin: 14px auto 30px; background: #fff; padding: 16px; border-radius: 10px; }
+.panel h2 { font-size: 18px; margin: 0 0 4px; }
+.panel p { margin: 0 0 10px; color: #555; font-size: 14px; }
+.panel label { display: block; font-size: 14px; color: #555; margin: 12px 0 6px; }
+.panel input { width: 100%; font: inherit; font-size: 16px; padding: 11px 12px; border: 1px solid #9a9ca1; border-radius: 8px; }
+#pad { display: block; width: 100%; height: 200px; border: 1px dashed #9a9ca1; border-radius: 8px; touch-action: none; background: #fff; }
+.bar { display: flex; justify-content: space-between; align-items: center; margin-top: 6px; font-size: 13px; color: #6b6b6b; }
+.btn { display: block; width: 100%; margin-top: 14px; padding: 14px; font: 700 17px Inter, Arial, sans-serif; color: #fff; background: #e41920; border: 0; border-radius: 8px; cursor: pointer; }
+.btn.ghost { width: auto; margin: 0; padding: 6px 14px; font-size: 14px; font-weight: 400; color: #1a1a1a; background: #fff; border: 1px solid #9a9ca1; }
+.btn.wa { background: #1f8f4e; }
+.btn:disabled { opacity: .6; }
+.msg { margin: 10px 0 0; font-size: 15px; color: #e41920; }
+.ok { background: #eef8f1; border: 1px solid #b9dfc6; border-radius: 8px; padding: 12px; margin-top: 4px; font-size: 15px; }
 [hidden] { display: none !important; }
 </style>
 </head>
 <body data-wa="919434282223">
-<header><div class="wrap">
-  <div class="brand"><b>AIM ENTERPRISES</b><span>Canon Authorised Partner · Sri Vijaya Puram</span></div>
-  <img src="assets/canon-logo.svg" alt="Canon">
-</div></header>
-<main class="wrap">
-  <div id="bad" hidden>
-    <h1>Link not valid</h1>
-    <p>This signing link is incomplete. Please ask AIM Enterprises to send it again, or call <a href="tel:+919434282223">+91 94342 82223</a>.</p>
+<div class="panel" id="bad" hidden><h2>Link not valid</h2><p>This signing link is incomplete. Please ask AIM Enterprises to send it again, or call <a href="tel:+919434282223">+91 94342 82223</a>.</p></div>
+
+<div id="fit" hidden><div id="sheet">
+  <div class="hdr"><div class="l"><img src="assets/logo-report.png" alt="AIM Enterprises"><div class="p">CANON AUTHORISED PARTNER · SRI VIJAYA PURAM (PORT BLAIR)</div>
+    <div class="a">Shop No. 3, No. 112 Middle Point, MG Road, opp. BJP Bhawan, Sri Vijaya Puram 744101 · +91 94342 82223 · +91 3192 220900 · info@aimenterprises.net</div></div>
+    <div class="r"><img src="assets/canon-logo-report.png" alt="Canon">GSTIN<br>35AKEPP1123F1ZM<br>aimenterprises.net</div></div>
+  <div class="title"><h1>Service Report</h1><div class="jn">Job number <b id="jn"></b></div></div>
+  <div id="secs"></div>
+  <div class="conf">I confirm the above work was carried out to my satisfaction.</div>
+  <div class="sig">
+    <div><img id="sigimg" alt="" hidden><span>Customer signature</span><small>Name: <b id="sname">______________________</b> &nbsp; Date: <b id="sdate">___________</b></small></div>
+    <div><span>Engineer signature<b id="eng"></b></span><small>Date: <b id="edate">___________</b></small></div>
   </div>
-  <div id="page" hidden>
-    <h1>Service Report</h1>
-    <p class="job">Job number <span id="job"></span></p>
-    <dl id="rows"></dl>
-    <form id="form">
-      <label for="pad">Please sign below with your finger</label>
-      <canvas id="pad" aria-label="Signature pad"></canvas>
-      <div class="bar"><span>Sign inside the box</span><button type="button" class="btn ghost" id="clear">Clear</button></div>
-      <label for="name">Your name</label>
-      <input id="name" autocomplete="name" required>
-      <p class="confirm">I confirm the above work was carried out to my satisfaction.</p>
-      <button class="btn" type="submit">Sign and Send to AIM</button>
-      <p class="msg" id="msg" hidden></p>
-    </form>
-    <div class="done" id="done" hidden>
-      <b>Thank you. Your signed report is ready.</b>
-      <p>If WhatsApp did not open, tap the button below and send the saved image to AIM Enterprises.</p>
-      <button class="btn wa" type="button" id="again">Send Signed Report on WhatsApp</button>
-      <img id="preview" alt="Signed service report">
-    </div>
+  <div class="foot"><span>AIM Enterprises, Canon Authorised Partner</span><span id="ft"></span></div>
+</div></div>
+
+<div class="panel" id="panel" hidden>
+  <form id="form">
+    <h2>Sign this service report</h2>
+    <p>Please check the report above, then sign below with your finger.</p>
+    <canvas id="pad" aria-label="Signature pad"></canvas>
+    <div class="bar"><span>Sign inside the box</span><button type="button" class="btn ghost" id="clear">Clear</button></div>
+    <label for="name">Your name</label>
+    <input id="name" autocomplete="name" required>
+    <button class="btn" type="submit" id="go">Sign and Send to AIM</button>
+    <p class="msg" id="msg" hidden></p>
+  </form>
+  <div id="done" hidden>
+    <div class="ok"><b>Thank you. The signed report is ready.</b><br>If WhatsApp did not open, tap the button below and send the PDF to AIM Enterprises.</div>
+    <button class="btn wa" type="button" id="again">Send Signed Report on WhatsApp</button>
   </div>
-  <footer><p>AIM Enterprises · Shop No. 3, No. 112 Middle Point, MG Road, Sri Vijaya Puram 744101 · +91 94342 82223 · info@aimenterprises.net</p></footer>
-</main>
+</div>
+
+<script src="assets/vendor/html2canvas-1.4.1.min.js" defer></script>
+<script src="assets/vendor/jspdf-2.5.1.umd.min.js" defer></script>
 <script>
-(function () {
-  // The report details travel in the link itself (#base64url JSON), so no server is needed.
-  // Keys: id, date, name, org, phone, address, model, serial, type, problem, engineer, work, parts, charges, remarks
-  var LABELS = [['date', 'Date'], ['type', 'Service type'], ['name', 'Customer'], ['org', 'Organisation'], ['phone', 'Mobile'], ['address', 'Address'],
-    ['model', 'Machine'], ['serial', 'Serial no.'], ['problem', 'Problem'], ['engineer', 'Engineer'], ['work', 'Work done'], ['parts', 'Parts replaced'],
-    ['charges', 'Charges'], ['remarks', 'Remarks']];
-  var $ = function (s) { return document.getElementById(s); };
+document.addEventListener('DOMContentLoaded', function () {
+  // Report data travels in the link: #base64url(JSON)
+  // { id, name, eng, date, s: [[ "SECTION", [[label, value, label2, value2], [label, value], ...]], ...] }
+  // A row with two pairs fills four cells; a row with one pair spans the full width. Wrap a value in *...* for bold.
+  var $ = function (i) { return document.getElementById(i); };
+  var esc = function (t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+  var val = function (t) { t = esc(t); return /^\*.*\*$/.test(t) ? '<b>' + t.slice(1, -1) + '</b>' : t; };
   var job = null;
   try {
     var b = location.hash.slice(1).replace(/-/g, '+').replace(/_/g, '/');
-    var bin = atob(b + '==='.slice((b.length + 3) % 4));
-    job = JSON.parse(decodeURIComponent(Array.prototype.map.call(bin, function (c) { return '%' + ('0' + c.charCodeAt(0).toString(16)).slice(-2); }).join('')));
+    var bin = atob(b + '==='.slice((b.length + 3) % 4)), bytes = new Uint8Array(bin.length);
+    for (var i = 0; i < bin.length; i++) bytes[i] = bin.charCodeAt(i);
+    job = JSON.parse(new TextDecoder().decode(bytes));
   } catch (e) { job = null; }
-  if (!job || !job.id) { $('bad').hidden = false; return; }
-  $('page').hidden = false;
-  $('job').textContent = job.id;
+  if (!job || !job.id || !job.s) { $('bad').hidden = false; return; }
+  $('fit').hidden = false; $('panel').hidden = false;
   document.title = 'Sign Service Report ' + job.id + ' | AIM Enterprises';
-  var dl = $('rows');
-  LABELS.forEach(function (l) {
-    if (!job[l[0]]) return;
-    var d = document.createElement('div'), dt = document.createElement('dt'), dd = document.createElement('dd');
-    dt.textContent = l[1]; dd.textContent = job[l[0]]; d.appendChild(dt); d.appendChild(dd); dl.appendChild(d);
-  });
+  $('jn').textContent = job.id;
+  $('ft').textContent = job.foot || ('Canon jobsheet ' + job.id);
+  if (job.eng) $('eng').textContent = ': ' + job.eng;
+  $('secs').innerHTML = job.s.map(function (sec) {
+    return '<table><tr><th class="sec" colspan="4">' + esc(sec[0]) + '</th></tr>' + sec[1].map(function (r) {
+      return r.length > 2
+        ? '<tr><td class="k">' + esc(r[0]) + '</td><td>' + val(r[1]) + '</td><td class="k">' + esc(r[2]) + '</td><td>' + val(r[3]) + '</td></tr>'
+        : '<tr><td class="k">' + esc(r[0]) + '</td><td colspan="3">' + val(r[1]) + '</td></tr>';
+    }).join('') + '</table>';
+  }).join('');
   $('name').value = job.name || '';
 
+  // Fit the A4 sheet to the screen width
+  var sheet = $('sheet'), fit = $('fit');
+  function scale() {
+    var s = Math.min(1, (window.innerWidth - 16) / 794);
+    sheet.style.transform = 'scale(' + s + ')';
+    fit.style.width = Math.round(794 * s) + 'px'; fit.style.height = Math.round(sheet.offsetHeight * s) + 'px';
+  }
+  scale(); window.addEventListener('resize', scale);
+
   // Signature pad
-  var cv = $('pad'), ctx = cv.getContext('2d'), drawing = false, inked = false, last = null;
+  var cv = $('pad'), ctx = cv.getContext('2d', { willReadFrequently: true }), drawing = false, inked = false, last = null;
   function size() {
     var r = cv.getBoundingClientRect(), dpr = window.devicePixelRatio || 1, keep = inked ? cv.toDataURL() : null;
     cv.width = Math.round(r.width * dpr); cv.height = Math.round(r.height * dpr);
-    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineWidth = 2.4; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
+    ctx.setTransform(dpr, 0, 0, dpr, 0, 0); ctx.lineWidth = 2.6; ctx.lineCap = 'round'; ctx.lineJoin = 'round'; ctx.strokeStyle = '#111';
     if (keep) { var im = new Image(); im.onload = function () { ctx.drawImage(im, 0, 0, r.width, r.height); }; im.src = keep; }
   }
   function pos(e) { var r = cv.getBoundingClientRect(); return { x: e.clientX - r.left, y: e.clientY - r.top }; }
-  cv.addEventListener('pointerdown', function (e) { e.preventDefault(); cv.setPointerCapture(e.pointerId); drawing = true; last = pos(e); ctx.beginPath(); ctx.arc(last.x, last.y, 1.1, 0, 7); ctx.fillStyle = '#111'; ctx.fill(); inked = true; });
+  cv.addEventListener('pointerdown', function (e) { e.preventDefault(); cv.setPointerCapture(e.pointerId); drawing = true; last = pos(e); ctx.beginPath(); ctx.arc(last.x, last.y, 1.2, 0, 7); ctx.fillStyle = '#111'; ctx.fill(); inked = true; });
   cv.addEventListener('pointermove', function (e) { if (!drawing) return; var p = pos(e); ctx.beginPath(); ctx.moveTo(last.x, last.y); ctx.lineTo(p.x, p.y); ctx.stroke(); last = p; });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach(function (t) { cv.addEventListener(t, function () { drawing = false; }); });
   window.addEventListener('resize', size); size();
   $('clear').addEventListener('click', function () { ctx.clearRect(0, 0, cv.width, cv.height); inked = false; });
 
-  var file = null, waText = '';
-  function msg(t) { var m = $('msg'); m.textContent = t; m.className = 'msg err'; m.hidden = !t; }
-
-  // Draws the signed report as one PNG
-  function render(name, done) {
-    var W = 1000, pad = 48, out = document.createElement('canvas'), x = out.getContext('2d');
-    x.font = '26px Arial';
-    function wrap(text, width) {
-      var lines = [], line = '';
-      String(text).split(/\s+/).forEach(function (w) { var t = line ? line + ' ' + w : w; if (x.measureText(t).width > width && line) { lines.push(line); line = w; } else line = t; });
-      lines.push(line); return lines;
-    }
-    var rows = [['Job number', job.id]].concat(LABELS.filter(function (l) { return job[l[0]]; }).map(function (l) { return [l[1], job[l[0]]]; }))
-      .map(function (r) { return [r[0], wrap(r[1], W - pad * 2 - 260)]; });
-    var sw = 420, sh = Math.round(cv.height * sw / cv.width);
-    var signedAt = new Date().toLocaleString('en-IN', { day: '2-digit', month: '2-digit', year: 'numeric', hour: '2-digit', minute: '2-digit' });
-    var H = 210 + rows.reduce(function (h, r) { return h + r[1].length * 36 + 16; }, 0) + sh + 170;
-    out.width = W; out.height = H;
-    x.fillStyle = '#fff'; x.fillRect(0, 0, W, H);
-    x.fillStyle = '#e41920'; x.font = 'bold 40px Arial'; x.fillText('AIM ENTERPRISES', pad, 70);
-    x.fillStyle = '#383838'; x.font = '22px Arial'; x.fillText('Canon Authorised Partner · Sri Vijaya Puram · +91 94342 82223', pad, 105);
-    x.fillStyle = '#000'; x.font = 'bold 32px Arial'; x.fillText('Service Report', pad, 165);
-    var y = 210;
-    rows.forEach(function (r) {
-      x.fillStyle = '#757575'; x.font = '24px Arial'; x.fillText(r[0], pad, y);
-      x.fillStyle = '#000'; x.font = '26px Arial';
-      r[1].forEach(function (t, k) { x.fillText(t, pad + 260, y + k * 36); });
-      y += r[1].length * 36 + 16;
-    });
-    y += 10;
-    x.drawImage(cv, pad, y, sw, sh); y += sh + 8;
-    x.strokeStyle = '#383838'; x.beginPath(); x.moveTo(pad, y); x.lineTo(pad + sw, y); x.stroke();
-    x.fillStyle = '#000'; x.font = '26px Arial'; x.fillText('Customer signature: ' + name, pad, y + 40);
-    x.fillStyle = '#757575'; x.font = '22px Arial'; x.fillText('Signed on ' + signedAt + ' (customer\'s phone)', pad, y + 76);
-    x.fillText('I confirm the above work was carried out to my satisfaction.', pad, y + 108);
-    out.toBlob(function (blob) { done(blob, out.toDataURL('image/png')); }, 'image/png');
+  // Crop the signature to its ink so it sits neatly in the signature box
+  function cropped() {
+    var w = cv.width, h = cv.height, d = ctx.getImageData(0, 0, w, h).data, x0 = w, y0 = h, x1 = 0, y1 = 0;
+    for (var y = 0; y < h; y += 2) for (var x = 0; x < w; x += 2) if (d[(y * w + x) * 4 + 3] > 20) { if (x < x0) x0 = x; if (x > x1) x1 = x; if (y < y0) y0 = y; if (y > y1) y1 = y; }
+    var m = 8; x0 = Math.max(0, x0 - m); y0 = Math.max(0, y0 - m); x1 = Math.min(w, x1 + m); y1 = Math.min(h, y1 + m);
+    var o = document.createElement('canvas'); o.width = x1 - x0; o.height = y1 - y0;
+    o.getContext('2d').drawImage(cv, x0, y0, o.width, o.height, 0, 0, o.width, o.height);
+    return o.toDataURL('image/png');
   }
 
+  var file = null, waText = '';
+  function msg(t) { $('msg').textContent = t; $('msg').hidden = !t; }
   function send() {
     if (file && navigator.canShare && navigator.canShare({ files: [file] })) {
       navigator.share({ files: [file], title: 'Signed Service Report ' + job.id, text: waText }).catch(function () {});
     } else {
       if (file) { var a = document.createElement('a'); a.href = URL.createObjectURL(file); a.download = file.name; document.body.appendChild(a); a.click(); a.remove(); }
-      location.href = 'https://wa.me/' + document.body.getAttribute('data-wa') + '?text=' + encodeURIComponent(waText);
+      setTimeout(function () { location.href = 'https://wa.me/' + document.body.getAttribute('data-wa') + '?text=' + encodeURIComponent(waText); }, 600);
     }
   }
 
@@ -165,16 +168,32 @@ footer { color: var(--grey); font-size: 12px; border-top: 1px solid var(--line);
     var name = $('name').value.trim();
     if (!inked) { msg('Please sign in the box before sending.'); return; }
     if (!name) { msg('Please enter your name.'); return; }
-    msg('');
-    render(name, function (blob, url) {
-      file = new File([blob], 'Signed-' + job.id.replace(/[^\w-]+/g, '-') + '.png', { type: 'image/png' });
-      waText = 'Signed service report ' + job.id + ' from ' + name + '. Work done to my satisfaction.';
-      $('preview').src = url; $('form').hidden = true; $('done').hidden = false;
-      send();
-    });
+    msg(''); $('go').disabled = true; $('go').textContent = 'Preparing signed report...';
+    var now = new Date(), dd = ('0' + now.getDate()).slice(-2) + '-' + ('0' + (now.getMonth() + 1)).slice(-2) + '-' + now.getFullYear();
+    $('sname').textContent = name; $('sdate').textContent = dd; $('edate').textContent = job.date || dd;
+    var img = $('sigimg'); img.hidden = false;
+    img.onload = function () {
+      var t = sheet.style.transform; sheet.style.transform = 'none';
+      html2canvas(sheet, { scale: 2, backgroundColor: '#ffffff', useCORS: true }).then(function (c) {
+        sheet.style.transform = t; scale();
+        var pdf = new window.jspdf.jsPDF({ unit: 'mm', format: 'a4' });
+        var w = 210, h = c.height * 210 / c.width;
+        if (h > 297) { w = 297 * c.width / c.height; h = 297; }
+        pdf.addImage(c.toDataURL('image/jpeg', 0.92), 'JPEG', (210 - w) / 2, 0, w, h);
+        file = new File([pdf.output('blob')], 'AIM-Service-Report-' + job.id.replace(/[^\w-]+/g, '-') + '-signed.pdf', { type: 'application/pdf' });
+        waText = 'Signed service report ' + job.id + ' from ' + name + '.';
+        $('form').hidden = true; $('done').hidden = false;
+        window.scrollTo(0, 0);
+        send();
+      }).catch(function () {
+        sheet.style.transform = t; scale();
+        $('go').disabled = false; $('go').textContent = 'Sign and Send to AIM'; msg('Could not prepare the report. Please try again.');
+      });
+    };
+    img.src = cropped();
   });
   $('again').addEventListener('click', send);
-})();
+});
 </script>
 </body>
 </html>
