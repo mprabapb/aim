@@ -1,8 +1,11 @@
 {
- "last_checked": "2026-11-30 09:05 UTC",
- "models": 299,
+ "last_checked": "2026-12-01 16:40 UTC",
+ "models": 301,
  "last_changes": {
-  "added": [],
+  "added": [
+   "imageFORCE 4000 Series (Price on request)",
+   "imageFORCE 4100 Series (Price on request)"
+  ],
   "price": [],
   "photo": [],
   "removed": [],
@@ -131,6 +134,8 @@
   "imageclass-mf667cx": "https://in.canon/media/image/2025/08/26/2bdc18da25df4986884df86bcfab1354_MF667Cx_MF664Cdw__RFront_362x320.png",
   "imageclass-mf756cx-ii": "https://in.canon/media/image/2025/08/26/7dc8dd1136d646229f3fd28b91058d1f_MF750%20II%20Front_rev_362x320.png",
   "imageforce-1440": "https://in.canon/media/image/2025/12/12/5c215d8df079425c94367cf49d0562ed_BOX_A282_MFP_F_362X320.jpg.png",
+  "imageforce-4000-series": "https://in.canon/media/image/2026/08/18/4a6a3252b22146f5873e5fe48dc91aa9_imageFORCE%204000%20Series%2001.webp",
+  "imageforce-4100-series": "https://in.canon/media/image/2026/07/09/c82aeadc642a4f4697bb666177ffdf50_imageFORCE%204100%20Series%2001.webp",
   "imageforce-6100-series": "https://in.canon/media/image/2025/06/25/a140059ff1414155b28b1211effd0b76_imageFORCE%20Multi-function%20Device%20F_ASIA%2001.png",
   "imageforce-8100-series": "https://in.canon/media/image/2025/09/05/88f785a0847545ec92d46deabeebbbcd_No_130_8100_CTRAY_F_ASIA_362x320.2.png",
   "imageforce-c1333": "https://in.canon/media/image/2025/12/12/77ceca130fcd4ca19415551e08c1b0e5_Box_imageFORCE%20C1333_MFP_F_362X320.jpg.png",
