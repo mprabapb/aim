@@ -5841,6 +5841,78 @@
    "Print speed of up to 26 page per minute"
   ]
  },
+ "imageforce-c3100-series": {
+  "specs": [
+   [
+    "Machine type",
+    "A3 colour multifunctional"
+   ],
+   [
+    "Core functions",
+    "Print, copy, scan, send, store and optional fax"
+   ],
+   [
+    "Processor",
+    "Canon dual custom processor (Shared)"
+   ],
+   [
+    "Control panel",
+    "256.54 mm (10.1 inch) TFT LCD WSVGA colour touch panel"
+   ],
+   [
+    "Memory",
+    "Standard: RAM 5.0 GB"
+   ],
+   [
+    "Storage",
+    "Standard: (SSD) 256 GB\nOptional: (SSD) 1 TB"
+   ],
+   [
+    "Interface connection",
+    "NETWORK\nStandard: 1000Base-T/100Base-TX/10Base-T\nOptional: Wireless LAN (IEEE 802.11 a/b/g/n/ac/ax)\nOTHERS\nStandard: USB 2.0 (Host) ×1, USB 3.0 (Host) ×1, USB 2.0 (Device) ×1\nOptional: Serial interface"
+   ],
+   [
+    "Paper supply capacity\n(A4, 80 gsm)",
+    "Standard: 1,200 sheets\n100 sheets: Multi-purpose tray ×1\n550 sheets: Standard cassette ×2\nMaximum: 6,350 sheets (with High Capacity Cassette Feeding Unit-G1 + Paper Deck Unit-F3)"
+   ],
+   [
+    "Paper output capacity\n(A4, 80 gsm)",
+    "Standard: 250 sheets\nMaximum: 3,450 sheets (with Staple Finisher-AH1 or Booklet Finisher-AH1 and Copy Tray-T2)"
+   ],
+   [
+    "Supported media types",
+    "Multi-purpose tray:\nThin, Plain, Recycled, Colour, Heavy, Coated*1, Tracing, Bond, Transparency, Labels, Pre-punched, Letterhead, Envelope\nUpper cassette:\nThin, Plain, Recycled, Colour, Heavy, Bond, Transparency, Pre-punched, Letterhead, Envelope*2\nLower cassette:\nThin, Plain, Recycled, Colour, Heavy, Bond, Transparency, Pre-punched, Letterhead, Envelope*3"
+   ],
+   [
+    "Supported media sizes",
+    "Multi-purpose tray:\nStandard size: SRA3, A3, A4, A4R, A5, A5R, A6R, B4, B5, B5R\nCustom size: 98.4 × 139.7 mm to 320.0 × 457.2 mm\nFree size: 100.0 × 148.0 mm to 304.8 × 457.2 mm\nLong sheet*4: 98.4 × 457.3 mm to 320.0 mm × 1,200.0 mm\nEnvelopes: COM10 No.10, Monarch, ISO-C5, DL\nEnvelope custom size: 98.0 × 98.0 mm to 320.0 × 457.2 mm\nUpper cassette:\nStandard size: A4, A5, A5R, A6R, B5\nCustom size: 105.0 × 148.0 mm to 297.0 × 215.9 mm\nEnvelopes: ISO-C5\nLower cassette:\nStandard size: A3, A4, A4R, A5, A5R, A6R, B4, B5, B5R\nCustom size: 105.0 x 148.0 mm to 304.8 x 457.2 mm\nEnvelopes*3: COM10 No.10, Monarch, DL"
+   ],
+   [
+    "Supported media weights",
+    "Multi-purpose tray: 52 to 300 gsm (Only 60 to 300 gsm supported with Media Adjustment Kit-A1*5)\nUpper/lower cassette: 52 to 256 gsm\nDuplex: 52 to 220 gsm"
+   ],
+   [
+    "Warm-up time\n(Quick start mode: ON)",
+    "Quick startup mode: 4 s or less*6\nFrom power ON: 10 s or less*7\nFrom sleep mode: 10 s or less"
+   ],
+   [
+    "Dimensions\n(W × D × H)",
+    "With platen cover-Y3: 565 × 745 × 788 mm\nWith single pass DADF-E1: 565 × 745 × 897 mm\nWith single pass DADF-F1: 565 × 745 × 862 mm"
+   ],
+   [
+    "Installation space (W × D)",
+    "Basic:\n978 × 1,141 mm (right door & multi-purpose tray opened + paper cassette opened)\nFully configured:\n1,806 × 1,141 mm (with Single Pass DADF-E1/F1 + Staple Finisher-AH1/Booklet Finisher-AH1 + Paper Deck Unit-F3 + paper cassette open)"
+   ],
+   [
+    "Weight*8",
+    "With platen cover-Y3: Approx. 77 kg\nWith single pass DADF-E1: Approx. 91 kg\nWith single pass DADF-F1: Approx. 84 kg"
+   ]
+  ],
+  "features": [
+   "A3 colour",
+   "Print speed of up to 35 page per minute"
+  ]
+ },
  "imageforce-c3150-series": {
   "specs": [
    [
