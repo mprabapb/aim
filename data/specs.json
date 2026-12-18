@@ -5345,6 +5345,134 @@
    ""
   ]
  },
+ "imageclass-mf752cdw": {
+  "specs": [
+   [
+    "Printing Method",
+    "Colour Laser Beam Printing"
+   ],
+   [
+    "Print Speed\nA4",
+    "33 / 33 pages per minute (Mono / Colour)"
+   ],
+   [
+    "Letter",
+    "35 / 35 pages per minute (Mono / Colour)"
+   ],
+   [
+    "2-Sided",
+    "29 / 29 pages per minute (Mono / Colour)"
+   ],
+   [
+    "Print Resolution",
+    "600 x 600 dpi"
+   ],
+   [
+    "Print Quality with Image Refinement Technology",
+    "1 200 (eq.) x 1 200 dpi (eq.)"
+   ],
+   [
+    "Warm-Up Time (From Power On)",
+    "14 s or less"
+   ],
+   [
+    "First Print Out Time (FPOT) (Approx.)\nA4",
+    "7.1 / 7.1 s (Mono / Colour)"
+   ],
+   [
+    "Letter",
+    "7.0 / 7.0 s (Mono / Colour)"
+   ],
+   [
+    "Recovery Time (From Sleep Mode)",
+    "5.3 s or less"
+   ],
+   [
+    "Print Language",
+    "UFR II, PCL 6"
+   ],
+   [
+    "Auto Duplex Print",
+    "Yes"
+   ],
+   [
+    "Print Margins",
+    "Top/Bottom/Left/Right Margin: 5 mm\nTop/Bottom/Left/Right Margin: 10 mm (Envelope)"
+   ],
+   [
+    "Supported File Format for USB Direct Print",
+    "JPEG, TIFF, PDF"
+   ]
+  ],
+  "features": [
+   "Print, Scan, Copy",
+   "Print Speed (A4): Up to 33 pages per minute (ppm) (mono/colour)",
+   "Scan Speed (2-Sided A4): Up to 100 / 80 images per minutes (ipm) (mono/colour)",
+   "Print resolution: Up to 1 200 x 1 200 dpi (equivalent)",
+   "USB 2.0 HS, Gigabit Ethernet, Wi-Fi, Direct Connection",
+   "Recommended Monthly Print Volume: 750 - 4 000 pages"
+  ]
+ },
+ "imageclass-mf752cdw-ii": {
+  "specs": [
+   [
+    "Printing Method",
+    "Colour Laser Beam Printing"
+   ],
+   [
+    "A4*1 (Mono/Colour)",
+    "33 / 33 pages per minute"
+   ],
+   [
+    "Letter*1 (Mono/Colour)",
+    "35 / 35 pages per minute"
+   ],
+   [
+    "2-Sided, A4 (Mono/Colour)",
+    "29 / 29 images per minute"
+   ],
+   [
+    "Print Resolution",
+    "600 x 600 dpi"
+   ],
+   [
+    "Print Quality with Image Refinement Technology",
+    "1,200 x 1,200 dpi (equivalent)"
+   ],
+   [
+    "Warm-Up Time (From Power On)",
+    "14 s or less"
+   ],
+   [
+    "A4 (Mono/Colour)",
+    "7.1 / 7.1 s"
+   ],
+   [
+    "Print Language",
+    "UFR II, PCL 6"
+   ],
+   [
+    "Auto Duplex Print",
+    "Yes"
+   ],
+   [
+    "Print Margins",
+    "Top/Bottom/Left/Right Margin: 5 mm\nTop/Bottom/Left/Right Margin: 10 mm (Envelope)"
+   ],
+   [
+    "Supported File Format for USB Direct Print",
+    "JPEG, TIFF, PDF"
+   ]
+  ],
+  "features": [
+   "Print, Scan, Copy",
+   "Print Speed (A4): Up to 33 pages per minute (Mono/Colour)",
+   "Scan Speed (2-sided, A4): Up to 100/80 images per minute (Mono/Colour)",
+   "Print resolution: Up to 1,200 x 1,200 dpi (equivalent)",
+   "Gigabit Ethernet, Wi-Fi, Direct Connection",
+   "Recommended Monthly Print Volume: 750 - 4,000 pages"
+  ]
+ },
  "imageclass-mf756cx-ii": {
   "specs": [
    [

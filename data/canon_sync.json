@@ -1,8 +1,11 @@
 {
- "last_checked": "2026-12-17 06:36 UTC",
- "models": 302,
+ "last_checked": "2026-12-18 06:00 UTC",
+ "models": 304,
  "last_changes": {
-  "added": [],
+  "added": [
+   "imageCLASS MF752Cdw II (Rs 101835)",
+   "imageCLASS MF752Cdw (Rs 90535)"
+  ],
   "price": [],
   "photo": [],
   "removed": [],
@@ -129,6 +132,8 @@
   "imageclass-mf662cdw": "https://in.canon/media/image/2025/08/26/c9f03088c5844485a1de84782cff1063_MF662Cdw_RFront_362x320.png",
   "imageclass-mf664cdw": "https://in.canon/media/image/2025/08/26/3a49787708f24f219ef2e383bea53494_MF667Cx_MF664Cdw__RFront_362x320.png",
   "imageclass-mf667cx": "https://in.canon/media/image/2025/08/26/2bdc18da25df4986884df86bcfab1354_MF667Cx_MF664Cdw__RFront_362x320.png",
+  "imageclass-mf752cdw": "https://in.canon/media/image/2022/07/13/b5caf158719e4cbf8202b789bd3b5c83_MF752Cdw_front_362.png",
+  "imageclass-mf752cdw-ii": "https://in.canon/media/image/2025/08/26/03737625dc0a4e8eb2e981bffe1a6588_MF750%20II%20Front_rev_362x320.png",
   "imageclass-mf756cx-ii": "https://in.canon/media/image/2025/08/26/7dc8dd1136d646229f3fd28b91058d1f_MF750%20II%20Front_rev_362x320.png",
   "imageforce-1440": "https://in.canon/media/image/2025/12/12/5c215d8df079425c94367cf49d0562ed_BOX_A282_MFP_F_362X320.jpg.png",
   "imageforce-4000-series": "https://in.canon/media/image/2026/08/18/4a6a3252b22146f5873e5fe48dc91aa9_imageFORCE%204000%20Series%2001.webp",
