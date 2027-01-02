@@ -44,7 +44,7 @@ Ink Cartridges,CLI-65 M (Magenta),Ink Cartridge,,1976,PIXMA PRO-200,https://in.c
 Ink Cartridges,CLI-65 PC (Photo Cyan),Ink Cartridge,,1976,PIXMA PRO-200,https://in.canon/en/consumer/pixma-pro-200/main/product
 Ink Cartridges,CLI-65 PM (Photo Magenta),Ink Cartridge,,1976,PIXMA PRO-200,https://in.canon/en/consumer/pixma-pro-200/main/product
 Ink Cartridges,CLI-65 Y (Yellow),Ink Cartridge,,1976,PIXMA PRO-200,https://in.canon/en/consumer/pixma-pro-200/main/product
-Ink Cartridges,CLI-751 M (Magenta),Ink Cartridge,307,1000,PIXMA iP8770; PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ip8770/main/product
+Ink Cartridges,CLI-751 M (Magenta),Ink Cartridge,327,1000,PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ix6770/main/product
 Ink Cartridges,PG-47 (Pigment Black),Ink Cartridge,400,720,PIXMA E3370; PIXMA E4570; PIXMA E470,https://in.canon/en/consumer/pixma-e3370/black/product
 Ink Cartridges,PG-745XL PGBK (Pigment Black),Ink Cartridge,300,1460,PIXMA MG2570S; PIXMA MG2577S; PIXMA MG3070S; PIXMA TS207; PIXMA TS307a,https://in.canon/en/consumer/pixma-mg2570s/main/product
 Ink Cartridges,PGI-2700 (Black),Ink Cartridge,1000,1885,MAXIFY MB5170; MAXIFY MB5470; MAXIFY iB4170,https://in.canon/en/consumer/maxify-mb5170/main/product
@@ -56,8 +56,8 @@ Ink Cartridges,PGI-2700XL (Cyan),Ink Cartridge,1500,2475,MAXIFY MB5170; MAXIFY M
 Ink Cartridges,PGI-2700XL (Magenta),Ink Cartridge,1500,2475,MAXIFY MB5170; MAXIFY MB5470; MAXIFY iB4170,https://in.canon/en/consumer/maxify-mb5170/main/product
 Ink Cartridges,PGI-2700XL (Yellow),Ink Cartridge,1500,2475,MAXIFY MB5170; MAXIFY MB5470; MAXIFY iB4170,https://in.canon/en/consumer/maxify-mb5170/main/product
 Ink Cartridges,PGI-35 (Pigment Black),Ink Cartridge,200,1189,PIXMA TR160,https://in.canon/en/consumer/pixma-tr160/main/product
-Ink Cartridges,PGI-750 (Pigment Black),Ink Cartridge,300,1213,PIXMA iP8770; PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ip8770/main/product
-Ink Cartridges,PGI-750XL (Pigment Black),Ink Cartridge,500,1687,PIXMA iP8770; PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ip8770/main/product
+Ink Cartridges,PGI-750 (Pigment Black),Ink Cartridge,300,1213,PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ix6770/main/product
+Ink Cartridges,PGI-750XL (Pigment Black),Ink Cartridge,500,1687,PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ix6770/main/product
 Ink Cartridges,PGI-755 (Pigment Black),Ink Cartridge,800,2094,PIXMA iX6770; PIXMA iX6870,https://in.canon/en/consumer/pixma-ix6770/main/product
 Large Format Inks,"PFI-050 BK (Black, 70ml)",Ink Bottle,,Price on request,imagePROGRAF TC-21; imagePROGRAF TC-21M,https://in.canon/en/business/imageprograf-tc-21/main/product
 Large Format Inks,"PFI-050 C (Cyan, 70ml)",Ink Bottle,,Price on request,imagePROGRAF TC-21; imagePROGRAF TC-21M,https://in.canon/en/business/imageprograf-tc-21/main/product
@@ -186,22 +186,22 @@ Toner Cartridges,Cartridge 069H Black,Toner Cartridge,7600,23090,imageCLASS LBP6
 Toner Cartridges,Cartridge 069H Cyan,Toner Cartridge,5500,28270,imageCLASS LBP673Cdw II; imageCLASS LBP674Cx II; imageCLASS MF756Cx II; imageCLASS MF752Cdw II; imageCLASS MF752Cdw,https://in.canon/en/consumer/imageclass-lbp673cdw-ii/main/product
 Toner Cartridges,Cartridge 069H Magenta,Toner Cartridge,5500,28270,imageCLASS LBP673Cdw II; imageCLASS LBP674Cx II; imageCLASS MF756Cx II; imageCLASS MF752Cdw II; imageCLASS MF752Cdw,https://in.canon/en/consumer/imageclass-lbp673cdw-ii/main/product
 Toner Cartridges,Cartridge 069H Yellow,Toner Cartridge,5500,28270,imageCLASS LBP673Cdw II; imageCLASS LBP674Cx II; imageCLASS MF756Cx II; imageCLASS MF752Cdw II; imageCLASS MF752Cdw,https://in.canon/en/consumer/imageclass-lbp673cdw-ii/main/product
-Toner Cartridges,Cartridge 070 Black,Toner Cartridge,3000,11575,imageCLASS LBP246dw II; imageCLASS LBP248x II; imageCLASS MF469x II,https://in.canon/en/consumer/imageclass-lbp246dw-ii/main/product
-Toner Cartridges,Cartridge 070H Black,Toner Cartridge,10200,20070,imageCLASS LBP246dw II; imageCLASS LBP248x II; imageCLASS MF469x II,https://in.canon/en/consumer/imageclass-lbp246dw-ii/main/product
+Toner Cartridges,Cartridge 070 Black,Toner Cartridge,3000,11575,imageCLASS LBP246dw II; imageCLASS LBP248x II; imageCLASS MF465dw II; imageCLASS MF469x II,https://in.canon/en/consumer/imageclass-lbp246dw-ii/main/product
+Toner Cartridges,Cartridge 070H Black,Toner Cartridge,10200,20070,imageCLASS LBP246dw II; imageCLASS LBP248x II; imageCLASS MF465dw II; imageCLASS MF469x II,https://in.canon/en/consumer/imageclass-lbp246dw-ii/main/product
 Toner Cartridges,Cartridge 071,Toner Cartridge,1200,4675,imageCLASS LBP122dw; imageCLASS LBP122dw II; imageCLASS MF271dn; imageCLASS MF272dw; imageCLASS MF274dn; imageCLASS MF275dw,https://in.canon/en/consumer/imageclass-lbp122dw/main/product
 Toner Cartridges,Cartridge 071H,Toner Cartridge,2500,7645,imageCLASS LBP122dw; imageCLASS LBP122dw II; imageCLASS MF271dn; imageCLASS MF272dw; imageCLASS MF274dn; imageCLASS MF275dw,https://in.canon/en/consumer/imageclass-lbp122dw/main/product
 Toner Cartridges,Cartridge 072 Black,Toner Cartridge,1400,4949,imageCLASS LBP171dn; imageCLASS LBP172dw; imageCLASS MF284dw; imageCLASS MF286dn; imageCLASS MF289dw,https://in.canon/en/consumer/imageclass-lbp171dn/main/product
 Toner Cartridges,Cartridge 072H Black,Toner Cartridge,4100,11469,imageCLASS LBP171dn; imageCLASS LBP172dw; imageCLASS MF284dw; imageCLASS MF286dn; imageCLASS MF289dw,https://in.canon/en/consumer/imageclass-lbp171dn/main/product
 Toner Cartridges,Cartridge 073,Toner Cartridge,27000,31605,imageCLASS LBP361dw,https://in.canon/en/consumer/imageclass-lbp361dw/main/product
 Toner Cartridges,Cartridge 073L,Toner Cartridge,11500,19840,imageCLASS LBP361dw,https://in.canon/en/consumer/imageclass-lbp361dw/main/product
-Toner Cartridges,Cartridge 075 Black,Toner Cartridge,1400,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075 Cyan,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075 Magenta,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075 Yellow,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075H Black,Toner Cartridge,3500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075H Cyan,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075H Magenta,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
-Toner Cartridges,Cartridge 075H Yellow,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw; imageCLASS MF667cx,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075 Black,Toner Cartridge,1400,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075 Cyan,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075 Magenta,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075 Yellow,Toner Cartridge,1300,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075H Black,Toner Cartridge,3500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075H Cyan,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075H Magenta,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
+Toner Cartridges,Cartridge 075H Yellow,Toner Cartridge,2500,Price on request,imageCLASS LBP646cdw; imageCLASS LBP647cdw; imageCLASS MF662cdw; imageCLASS MF664cdw,https://in.canon/en/consumer/imageclass-lbp646cdw/main/product
 Toner Cartridges,Cartridge 076 Black,Toner Cartridge,15000,41529,imageCLASS LBP811Cx,https://in.canon/en/consumer/imageclass-lbp811cx/main/product
 Toner Cartridges,Cartridge 076 Cyan,Toner Cartridge,14000,62669,imageCLASS LBP811Cx,https://in.canon/en/consumer/imageclass-lbp811cx/main/product
 Toner Cartridges,Cartridge 076 Magenta,Toner Cartridge,14000,62669,imageCLASS LBP811Cx,https://in.canon/en/consumer/imageclass-lbp811cx/main/product
